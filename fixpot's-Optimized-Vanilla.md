@@ -1,4 +1,4 @@
-# fixpoot's Optimized Vanilla+
+# fixpot's Optimized Vanilla+
 
 A lightweight, performance-focused Fabric modpack for **Minecraft 26.2**. No new items, no new dimensions — just the classic vanilla experience running as smooth as possible.
 
@@ -9,7 +9,7 @@ All results tested on a **MacBook Pro 13" (M1, 16GB RAM)** — a mid-range lapto
 | Server | Before | After |
 |---|---|---|
 | Realms (own world) | 50–70 FPS | 65–100 FPS |
-| Hypixel | — | 90–120 FPS |
+| Hypixel | 60-70 FPS | 120-250 FPS |
 
 The pack turns a laggy, stuttery experience into a smooth one, without changing how the game looks or plays.
 
@@ -29,7 +29,7 @@ No shaders are included by default — shaders are one of the biggest FPS killer
 ## How to download and install
 
 1. Download and install the **[Modrinth App](https://modrinth.com/app)** — a free launcher that installs mods automatically.
-2. Open the Modrinth App and go to the **[fixpoot's Optimized Vanilla+ page](https://modrinth.com/modpack/optimized-vanilla-imthefixpot)**.
+2. Open the Modrinth App and go to the **fixpot's Optimized Vanilla+ page**.
 3. Click **Install**. The app will download Minecraft 26.2, Fabric, and every mod in the pack automatically.
 4. Once installed, hit **Play** from the Modrinth App.
 
