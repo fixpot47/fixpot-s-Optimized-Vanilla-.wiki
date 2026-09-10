@@ -8,8 +8,8 @@ All results tested on a **MacBook Pro 13" (M1, 16GB RAM)** — a mid-range lapto
 
 | Server | Before | After |
 |---|---|---|
-| Realms (own world) | 50–70 FPS | 65–100 FPS |
-| Hypixel | 60-70 FPS | 120-250 FPS |
+| Realms (own world) | 50–70 FPS | 65–350 FPS |
+| Hypixel | 60-70 FPS | 120-300 FPS |
 
 The pack turns a laggy, stuttery experience into a smooth one, without changing how the game looks or plays.
 
